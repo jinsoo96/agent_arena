@@ -366,27 +366,27 @@ Every design choice in agent-colosseum is grounded in published research:
 | Deterministic judge (temp=0) | Correlates r=0.71 with human judgment | SOTOPIA |
 | Synthesis round | Debaters themselves reach conclusion, not external judge | Novel |
 
-## References
+<details>
+<summary><b>References</b></summary>
 
-### Core Multi-Agent Debate
-
+#### Core Multi-Agent Debate
 - [Du et al. (2023)](https://arxiv.org/abs/2305.14325) — Improving Factuality and Reasoning in Language Models through Multiagent Debate
 - [Liang et al. (EMNLP 2024)](https://arxiv.org/abs/2305.19118) — Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate
 - [Chan et al. (2023)](https://arxiv.org/abs/2308.07201) — ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate
 - [CAMEL (NeurIPS 2023)](https://arxiv.org/abs/2303.17760) — Communicative Agents for "Mind" Exploration of Large Language Model Society
 
-### Agent Architecture & Evaluation
-
+#### Agent Architecture & Evaluation
 - [Park et al. (UIST 2023)](https://arxiv.org/abs/2304.03442) — Generative Agents: Interactive Simulacra of Human Behavior
 - [SOTOPIA (ICLR 2024)](https://arxiv.org/abs/2310.11667) — Interactive Evaluation for Social Intelligence in Language Agents
 - [MetaGPT (2023)](https://arxiv.org/abs/2308.00352) — Meta Programming for A Multi-Agent Collaborative Framework
 - [Tree of Thoughts (2023)](https://arxiv.org/abs/2305.10601) — Deliberate Problem Solving with Large Language Models
 
-### Personality & Behavior
-
+#### Personality & Behavior
 - [BIG5-CHAT (ACL 2025)](https://arxiv.org/abs/2410.16491) — Shaping LLM Personalities via Training on Human-Grounded Data
 - [Agentic LLMs Survey (2025)](https://arxiv.org/abs/2503.23037) — Theory of Mind, multi-agent cooperation, social norms
 - [Dynamic Personality (ACL 2025)](https://aclanthology.org/2025.findings-acl.1185.pdf) — Personality evolution during interaction
+
+</details>
 
 ## License
 
