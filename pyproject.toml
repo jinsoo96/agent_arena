@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-arena"
+version = "0.1.0"
+description = "Multi-agent arena framework. Prove that agents debating, researching, and red-teaming produce better answers than a single agent."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Jinsoo Kim", email = "wlstn010203@gmail.com" },
+]
+keywords = [
+    "llm", "multi-agent", "debate", "reasoning", "benchmark",
+    "red-team", "peer-review", "agent", "ai", "research",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+    "Framework :: AsyncIO",
+]
+
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40"]
+openai = ["openai>=1.0"]
+all = ["anthropic>=0.40", "openai>=1.0"]
+dev = ["pytest", "pytest-asyncio", "ruff"]
+
+[project.urls]
+Homepage = "https://github.com/jinsoo96/agent-arena"
+Repository = "https://github.com/jinsoo96/agent-arena"
+Issues = "https://github.com/jinsoo96/agent-arena/issues"
+Documentation = "https://github.com/jinsoo96/agent-arena#readme"
+
+[tool.hatch.build.targets.sdist]
+include = ["agent_arena/", "LICENSE", "README.md"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["agent_arena"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
