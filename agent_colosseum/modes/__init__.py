@@ -7,8 +7,8 @@
 - peer_review: 1명 발표 → 나머지 리뷰 → 개선
 """
 
-from agent_arena.modes.research import research_mode
-from agent_arena.modes.redteam import redteam_mode
-from agent_arena.modes.peer_review import peer_review_mode
+from agent_colosseum.modes.research import research_mode
+from agent_colosseum.modes.redteam import redteam_mode
+from agent_colosseum.modes.peer_review import peer_review_mode
 
 __all__ = ["research_mode", "redteam_mode", "peer_review_mode"]

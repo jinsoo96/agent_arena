@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from agent_arena.providers.base import LLMProvider, LLMResponse
+from agent_colosseum.providers.base import LLMProvider, LLMResponse
 
 
 class AnthropicProvider(LLMProvider):
@@ -22,7 +22,7 @@ class AnthropicProvider(LLMProvider):
         try:
             from anthropic import AsyncAnthropic
         except ImportError:
-            raise ImportError("pip install agent-arena[anthropic]")
+            raise ImportError("pip install agent-colosseum[anthropic]")
 
         self._client = AsyncAnthropic(api_key=api_key)
         self._default_model = model

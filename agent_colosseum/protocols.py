@@ -22,7 +22,7 @@ import re
 from dataclasses import dataclass
 from typing import Any, Callable, Awaitable
 
-from agent_arena.models import (
+from agent_colosseum.models import (
     Debater,
     DebateConfig,
     DebateResult,
@@ -32,7 +32,7 @@ from agent_arena.models import (
     Statement,
     StatementType,
 )
-from agent_arena.prompts import (
+from agent_colosseum.prompts import (
     DEBATER_SYSTEM,
     DEBATE_TURN,
     DU_UPDATE,
@@ -44,7 +44,7 @@ from agent_arena.prompts import (
     ROLE_DESCRIPTIONS,
     SYNTHESIS_TURN,
 )
-from agent_arena.providers.base import LLMProvider, LLMResponse
+from agent_colosseum.providers.base import LLMProvider, LLMResponse
 
 logger = logging.getLogger(__name__)
 

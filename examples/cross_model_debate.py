@@ -12,11 +12,11 @@ Usage:
 
 import asyncio
 
-from agent_arena import DebateExecutor, DebateConfig, DebaterRole
-from agent_arena.models import Debater
-from agent_arena.providers.anthropic import AnthropicProvider
-from agent_arena.providers.openai import OpenAIProvider
-from agent_arena.providers.base import LLMProvider, LLMResponse
+from agent_colosseum import DebateExecutor, DebateConfig, DebaterRole
+from agent_colosseum.models import Debater
+from agent_colosseum.providers.anthropic import AnthropicProvider
+from agent_colosseum.providers.openai import OpenAIProvider
+from agent_colosseum.providers.base import LLMProvider, LLMResponse
 
 
 class MultiProvider(LLMProvider):

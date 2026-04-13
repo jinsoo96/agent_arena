@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from agent_arena.providers.base import LLMProvider, LLMResponse
+from agent_colosseum.providers.base import LLMProvider, LLMResponse
 
 
 class OpenAIProvider(LLMProvider):
@@ -23,7 +23,7 @@ class OpenAIProvider(LLMProvider):
         try:
             from openai import AsyncOpenAI
         except ImportError:
-            raise ImportError("pip install agent-arena[openai]")
+            raise ImportError("pip install agent-colosseum[openai]")
 
         self._client = AsyncOpenAI(api_key=api_key, base_url=base_url)
         self._default_model = model

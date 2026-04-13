@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "agent-arena"
+name = "agent-colosseum"
 version = "0.1.0"
-description = "Multi-agent arena framework. Prove that agents debating, researching, and red-teaming produce better answers than a single agent."
+description = "Multi-agent colosseum framework. Prove that agents debating, researching, and red-teaming produce better answers than a single agent."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
@@ -40,16 +40,16 @@ all = ["anthropic>=0.40", "openai>=1.0"]
 dev = ["pytest", "pytest-asyncio", "ruff"]
 
 [project.urls]
-Homepage = "https://github.com/jinsoo96/agent-arena"
-Repository = "https://github.com/jinsoo96/agent-arena"
-Issues = "https://github.com/jinsoo96/agent-arena/issues"
-Documentation = "https://github.com/jinsoo96/agent-arena#readme"
+Homepage = "https://github.com/jinsoo96/agent-colosseum"
+Repository = "https://github.com/jinsoo96/agent-colosseum"
+Issues = "https://github.com/jinsoo96/agent-colosseum/issues"
+Documentation = "https://github.com/jinsoo96/agent-colosseum#readme"
 
 [tool.hatch.build.targets.sdist]
-include = ["agent_arena/", "LICENSE", "README.md"]
+include = ["agent_colosseum/", "LICENSE", "README.md"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["agent_arena"]
+packages = ["agent_colosseum"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

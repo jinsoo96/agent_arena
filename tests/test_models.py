@@ -1,6 +1,6 @@
 """모델 단위 테스트."""
 
-from agent_arena.models import (
+from agent_colosseum.models import (
     Debater,
     DebateConfig,
     DebateResult,

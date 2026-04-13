@@ -1,4 +1,4 @@
-"""agent-arena: Multi-agent arena framework.
+"""agent-colosseum: Multi-agent arena framework.
 
 4 modes to prove multi-agent > single agent:
 - debate: Fight → consensus (Du, Liang, Chan)
@@ -7,7 +7,7 @@
 - peer_review: 1 author → N reviewers → improved output
 """
 
-from agent_arena.models import (
+from agent_colosseum.models import (
     DebateConfig,
     DebateResult,
     Debater,
@@ -16,8 +16,8 @@ from agent_arena.models import (
     Round,
     Statement,
 )
-from agent_arena.executor import DebateExecutor
-from agent_arena.protocols import Protocol, du_consensus, mad_debate, freestyle
+from agent_colosseum.executor import DebateExecutor
+from agent_colosseum.protocols import Protocol, du_consensus, mad_debate, freestyle
 
 __version__ = "0.1.0"
 

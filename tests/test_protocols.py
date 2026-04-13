@@ -1,12 +1,12 @@
 """프로토콜 유틸리티 테스트."""
 
-from agent_arena.protocols import (
+from agent_colosseum.protocols import (
     _extract_statement_type,
     _extract_confidence,
     _clean_tags,
     _parse_json_response,
 )
-from agent_arena.models import StatementType
+from agent_colosseum.models import StatementType
 
 
 def test_extract_statement_type():

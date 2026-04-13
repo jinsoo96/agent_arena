@@ -1,8 +1,8 @@
-# agent-arena
+# agent-colosseum
 
 **Make AI agents fight, research, and review each other — then prove the result is better than a single agent.**
 
-agent-arena is a Python framework for running multi-agent interactions (debate, collaborative research, red-teaming, peer review) and benchmarking them against single-agent baselines. It is provider-agnostic (Claude, GPT, Gemini, local models) and ships with built-in datasets and evaluation metrics.
+agent-colosseum is a Python framework for running multi-agent interactions (debate, collaborative research, red-teaming, peer review) and benchmarking them against single-agent baselines. It is provider-agnostic (Claude, GPT, Gemini, local models) and ships with built-in datasets and evaluation metrics.
 
 ## Why?
 
@@ -18,23 +18,23 @@ A single LLM has blind spots. It commits to an answer too early, hallucinates co
 | [CAMEL (NeurIPS 2023)](https://arxiv.org/abs/2303.17760) | Multi-agent wins **76.3%** vs single-agent 10.4% |
 | [Park et al. (2023)](https://arxiv.org/abs/2304.03442) | Full architecture (memory+reflection) **+41%** believability |
 
-agent-arena lets you reproduce these results, run your own experiments, and use multi-agent patterns in production.
+agent-colosseum lets you reproduce these results, run your own experiments, and use multi-agent patterns in production.
 
 ## Installation
 
 ```bash
-pip install agent-arena              # core only
-pip install agent-arena[anthropic]   # + Claude support
-pip install agent-arena[openai]      # + GPT support
-pip install agent-arena[all]         # everything
+pip install agent-colosseum              # core only
+pip install agent-colosseum[anthropic]   # + Claude support
+pip install agent-colosseum[openai]      # + GPT support
+pip install agent-colosseum[all]         # everything
 ```
 
 ## Quick Start
 
 ```python
 import asyncio
-from agent_arena import DebateExecutor, DebateConfig
-from agent_arena.providers.anthropic import AnthropicProvider
+from agent_colosseum import DebateExecutor, DebateConfig
+from agent_colosseum.providers.anthropic import AnthropicProvider
 
 async def main():
     provider = AnthropicProvider(model="claude-sonnet-4-6")
@@ -153,7 +153,7 @@ Phase 3: Final reviewed output
 Every mode accepts custom agents. Control the number, roles, personalities, and even which LLM model each agent uses.
 
 ```python
-from agent_arena import Debater, DebaterRole
+from agent_colosseum import Debater, DebaterRole
 
 debaters = [
     Debater(
@@ -198,11 +198,11 @@ result = await executor.peer_review(topic, debaters=debaters)  # first = author
 
 ## Cross-Model Debate
 
-Du et al. showed that ChatGPT (14/20) + Bard (11/20) debating together scored **17/20** — better than either alone. agent-arena supports this natively:
+Du et al. showed that ChatGPT (14/20) + Bard (11/20) debating together scored **17/20** — better than either alone. agent-colosseum supports this natively:
 
 ```python
-from agent_arena.providers.anthropic import AnthropicProvider
-from agent_arena.providers.openai import OpenAIProvider
+from agent_colosseum.providers.anthropic import AnthropicProvider
+from agent_colosseum.providers.openai import OpenAIProvider
 
 debaters = [
     Debater(name="Claude", role=DebaterRole.PROPONENT, model="claude-sonnet-4-6"),
@@ -216,7 +216,7 @@ debaters = [
 ## Configuration
 
 ```python
-from agent_arena import DebateConfig
+from agent_colosseum import DebateConfig
 
 config = DebateConfig(
     max_rounds=3,              # Du: 2-3 optimal, plateau at 4+
@@ -246,7 +246,7 @@ executor = DebateExecutor(provider, config=config)
 Built-in benchmarking to prove multi-agent > single agent with your own data:
 
 ```python
-from agent_arena.benchmark import BenchmarkRunner
+from agent_colosseum.benchmark import BenchmarkRunner
 
 runner = BenchmarkRunner(executor)
 
@@ -311,7 +311,7 @@ result = await executor.debate(topic, on_statement=on_statement)
 Implement the `LLMProvider` interface to use any LLM:
 
 ```python
-from agent_arena.providers.base import LLMProvider, LLMResponse
+from agent_colosseum.providers.base import LLMProvider, LLMResponse
 
 class OllamaProvider(LLMProvider):
     async def generate(
@@ -332,7 +332,7 @@ Built-in providers: `AnthropicProvider`, `OpenAIProvider` (also works with any O
 ## Architecture
 
 ```
-agent_arena/
+agent_colosseum/
 ├── models.py              # Debater, Statement, Round, DebateResult
 ├── prompts.py             # All prompts (English, provider-agnostic)
 ├── protocols.py           # Debate protocols (MAD, Du consensus, freestyle)
@@ -353,7 +353,7 @@ agent_arena/
 
 ## Design Decisions
 
-Every design choice in agent-arena is grounded in published research:
+Every design choice in agent-colosseum is grounded in published research:
 
 | Decision | Reasoning | Source |
 |----------|-----------|--------|

@@ -15,7 +15,7 @@ import logging
 import time
 from typing import Callable, Awaitable
 
-from agent_arena.models import (
+from agent_colosseum.models import (
     Debater,
     DebateConfig,
     DebateResult,
@@ -24,14 +24,14 @@ from agent_arena.models import (
     Statement,
     StatementType,
 )
-from agent_arena.prompts import (
+from agent_colosseum.prompts import (
     PEER_REVIEW_FINAL,
     PEER_REVIEW_PRESENT,
     PEER_REVIEW_REVIEW,
     PEER_REVIEW_REVISE,
 )
-from agent_arena.protocols import _clean_tags, _extract_confidence, _parse_json_response
-from agent_arena.providers.base import LLMProvider
+from agent_colosseum.protocols import _clean_tags, _extract_confidence, _parse_json_response
+from agent_colosseum.providers.base import LLMProvider
 
 logger = logging.getLogger(__name__)
 

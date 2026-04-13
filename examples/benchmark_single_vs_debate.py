@@ -9,10 +9,10 @@ Usage:
 import asyncio
 import logging
 
-from agent_arena import DebateExecutor, DebateConfig, DebaterRole
-from agent_arena.models import Debater
-from agent_arena.providers.anthropic import AnthropicProvider
-from agent_arena.benchmark import BenchmarkRunner
+from agent_colosseum import DebateExecutor, DebateConfig, DebaterRole
+from agent_colosseum.models import Debater
+from agent_colosseum.providers.anthropic import AnthropicProvider
+from agent_colosseum.benchmark import BenchmarkRunner
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 

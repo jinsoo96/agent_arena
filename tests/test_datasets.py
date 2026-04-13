@@ -1,6 +1,6 @@
 """데이터셋 테스트."""
 
-from agent_arena.benchmark.datasets import load_dataset, list_datasets
+from agent_colosseum.benchmark.datasets import load_dataset, list_datasets
 
 
 def test_list_datasets():

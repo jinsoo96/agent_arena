@@ -12,7 +12,7 @@ import logging
 import re
 from dataclasses import dataclass, field
 
-from agent_arena.providers.base import LLMProvider
+from agent_colosseum.providers.base import LLMProvider
 
 logger = logging.getLogger(__name__)
 

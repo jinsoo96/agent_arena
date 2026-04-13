@@ -7,9 +7,9 @@ Usage:
 import asyncio
 import os
 
-from agent_arena import DebateExecutor, DebateConfig, DebaterRole, Statement
-from agent_arena.models import Debater
-from agent_arena.providers.anthropic import AnthropicProvider
+from agent_colosseum import DebateExecutor, DebateConfig, DebaterRole, Statement
+from agent_colosseum.models import Debater
+from agent_colosseum.providers.anthropic import AnthropicProvider
 
 
 async def on_statement(stmt: Statement, round_num: int) -> None:

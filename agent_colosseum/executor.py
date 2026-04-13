@@ -32,19 +32,19 @@ import logging
 import time
 from typing import Callable, Awaitable
 
-from agent_arena.models import (
+from agent_colosseum.models import (
     Debater,
     DebateConfig,
     DebateResult,
     DebaterRole,
     Statement,
 )
-from agent_arena.prompts import SINGLE_AGENT
-from agent_arena.protocols import du_consensus, mad_debate, freestyle
-from agent_arena.modes.research import research_mode
-from agent_arena.modes.redteam import redteam_mode
-from agent_arena.modes.peer_review import peer_review_mode
-from agent_arena.providers.base import LLMProvider
+from agent_colosseum.prompts import SINGLE_AGENT
+from agent_colosseum.protocols import du_consensus, mad_debate, freestyle
+from agent_colosseum.modes.research import research_mode
+from agent_colosseum.modes.redteam import redteam_mode
+from agent_colosseum.modes.peer_review import peer_review_mode
+from agent_colosseum.providers.base import LLMProvider
 
 logger = logging.getLogger(__name__)
 

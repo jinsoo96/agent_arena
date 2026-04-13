@@ -21,15 +21,15 @@ import time
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from agent_arena.benchmark.datasets import Dataset, DataItem, load_dataset
-from agent_arena.benchmark.metrics import (
+from agent_colosseum.benchmark.datasets import Dataset, DataItem, load_dataset
+from agent_colosseum.benchmark.metrics import (
     AccuracyResult,
     QualityResult,
     evaluate_accuracy,
     evaluate_quality,
 )
-from agent_arena.executor import DebateExecutor
-from agent_arena.models import Debater, DebateConfig
+from agent_colosseum.executor import DebateExecutor
+from agent_colosseum.models import Debater, DebateConfig
 
 logger = logging.getLogger(__name__)
 
@@ -126,9 +126,9 @@ class BenchmarkRunner:
 
     Usage::
 
-        from agent_arena import DebateExecutor
-        from agent_arena.providers.anthropic import AnthropicProvider
-        from agent_arena.benchmark import BenchmarkRunner
+        from agent_colosseum import DebateExecutor
+        from agent_colosseum.providers.anthropic import AnthropicProvider
+        from agent_colosseum.benchmark import BenchmarkRunner
 
         provider = AnthropicProvider()
         executor = DebateExecutor(provider)
@@ -245,7 +245,7 @@ class BenchmarkRunner:
         max_items: int | None = None,
     ) -> list[BenchmarkResult]:
         """모든 데이터셋 벤치마크."""
-        from agent_arena.benchmark.datasets import list_datasets
+        from agent_colosseum.benchmark.datasets import list_datasets
         results = []
         for name in list_datasets():
             result = await self.run(name, protocol=protocol, max_items=max_items)
